@@ -18,15 +18,16 @@ int main() {
 
     // Repeat the "bubble up" pass
     for (int pass = 0; pass < n - 1; pass++) {
-        int i = 0, li = n - 1 - pass;
-        while (i < li) {
-            if (a[i] > a[i + 1]) {
-                swap(&a[i], &a[i + 1]);
-            }
-            i++;
+
+    int i = 0, last_i = n - 1;
+    while (i < last_i) {
+        if (a[i] > a[i + 1]) {
+            swap(&a[i], &a[i + 1]);
         }
+        i++;
     }
 
+}
     printf("Sorted array: ");
     for (int i = 0; i < n; i++) {
         printf("%d ", a[i]);
